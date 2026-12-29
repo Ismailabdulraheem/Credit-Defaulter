@@ -45,10 +45,9 @@ Predictions rely strictly on `23` historical and demographic features collected 
 ## 2. Repository Structure
 
 ```text
-├── 1-problem.md                         # Detailed problem framing notes (optional reference)
-├── 2-credit_card_clients.csv            # UCI Credit Card Default dataset (30,000 rows)
-├── 3-Credit_Default.ipynb               # Full EDA, preprocessing, cross-validation & evaluation notebook
-├── 5-credit_default_pipeline.joblib     # Serialized scikit-learn preprocessing + Random Forest pipeline
+├── credit_card_clients.csv            # UCI Credit Card Default dataset (30,000 rows)
+├── Credit_Default.ipynb               # Full EDA, preprocessing, cross-validation & evaluation notebook
+├── model_pipeline.joblib     # Serialized scikit-learn preprocessing + Random Forest pipeline
 └── README.md                            # Project overview, problem framing, results & usage guide
 ```
 
